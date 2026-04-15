@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignUp Form - MongoDB</title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"
+        integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <style>
+        body {
+            /* background-image: url('wallpaper.jpg'); */
+            height: 40px;
+            margin-top: 100px;
+            margin-left: 400px;
+
+        }
+
+        #submit {
+            background-color: rgb(100, 201, 152);
+        }
+
+        .wave {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            height: 100%;
+            z-index: -1;
+
+
+
+        }
+
+        .logo {
+            display: flex;
+            position: fixed;
+            margin-top: -140px;
+            margin-left: 650px;
+            height: 50px;
+            width: 55px;
+
+        }
+
+        h2 {
+            font-weight: bold;
+        }
+
+        .text {
+            display: flex;
+            position: fixed;
+            margin-top: 575px;
+            margin-left: 620px;
+            /* height: 35px;
+	width: 50px; */
+            font-weight: bolder;
+            font-size: 16px;
+
+        }
+
+        span {
+
+            color: rgb(100, 201, 151);
+        }
+
+        h3 {
+            margin-top: -10px;
+            font-weight: bold;
+            margin-bottom: 50px;
+            color: rgb(100, 201, 152);
+            font-size: 25px;
+            margin-left: -20px;
+
+        }
+
+        .avatar {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 120px;
+            height: 100px;
+            margin-left: 170px;
+        }
+
+        .row {
+            margin-left: 150px;
+            margin-top: -10px;
+        }
+
+        #usererror,
+        #passworderror,
+        #emailerror,
+        #numbererror {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h3>WELCOME TO RED WINGS WILDLIFE CONSERVATION</h3>
+        <div class="row">
+
+            <img class="wave" src="wave.png">
+            <div class="col-md-3">
+                <div class="logo">
+                    <img src="logo1-removebg-preview.png" alt="">
+                </div>
+
+            </div>
+
+            <div class="col-md-6 main">
+                <form action="/sign_up" onsubmit="return validation()" method="POST" autocomplete="off">
+
+                    <img class='avatar' src="avatar.svg">
+                    <h2>SIGNUP FORM</h2>
+
+                    <div class="form-group">
+                        <input type="text" class="box" id="name" name="name" placeholder="Name" required>
+                        <span id="usererror" class="text-danger"></span>
+                    </div>
+                    <br>
+                    <div class="form-group">
+                        <input type="text" class="box" id="email" name="email" placeholder="Email" required />
+                        <span id="emailerror" class="text-danger"></span>
+                    </div>
+                    <br>
+                    <div class="form-group">
+                    <input type="text" class="box" id="phno" name="phno" placeholder="Mobile" required />
+                    <span id="numbererror" class="text-danger"></span>
+                    </div>
+                 <br>
+                 <input type="text" class="box" id="password" name="password" placeholder="Password" required />
+                 <span id="passworderror" class="text-danger"></span>
+                 <br>
+                <input type="submit" value="Submit" id="submit" />
+                
+
+        </form>
+    </div>
+    <div class="col-md-3">
+    </div>
+    <div class="text">
+        <!-- <p>Made With ❤️ By <span>Parthiv Pathak </span> </p> -->
+    </div>
+    </div>
+    </div>
+    <script>
+
+        function validation() {
+            var username = document.getElementById('name').value; var password = document.getElementById('password').value; var email = document.getElementById('email').value;
+            var number = document.getElementById('phno').value;
+            var usercheck = /^[A-Za-z. ]{3,30}$/;
+            var passwordcheck = /^(?=.*[0-9])(?=.*[!@#$%^&*])(?=.*[A-Z])[a-zA-Z0-9!@#$%^&*]{8,16}$/; var emailcheck = /^[A-Za-z_]{3,}@[A-Za-z]{3,}[.]{1}[A-Za-z.]{2,6}$/
+            var mobilecheck = /^[0-9]{10}$/
+
+            if (usercheck.test(username)) {
+                document.getElementById('usererror').innerHTML = " ";
+            } else {
+                document.getElementById('usererror').innerHTML = "** username is invalid";
+            
+            }
+            if (passwordcheck.test(password)) {
+                document.getElementById('passworderror').innerHTML = " ";
+            } else {
+                document.getElementById('passworderror').innerHTML = "** password is invalid"; 
+            }
+
+            if (emailcheck.test(email)) {
+                document.getElementById('emailerror').innerHTML = " ";
+            } else {
+
+                document.getElementById('emailerror').innerHTML = "** email is invalid";
+                
+            }
+            if (mobilecheck.test(number)) {
+                document.getElementById('numbererror').innerHTML = " ";
+            }
+            else {
+                document.getElementById('numbererror').innerHTML = "** mobile number is invalid"; 
+            }
+        }
+    </script>
+
+</body>
+
+</html>

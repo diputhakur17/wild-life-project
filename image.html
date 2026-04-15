@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href='https://unpkg.com/boxicons@2.0.9/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style1.css">
+    <style>
+
+    </style>
+    <script>
+        function submitForm() {
+            // Prevent form submission
+            event.preventDefault();
+
+            // Get the form inputs
+            var name = document.getElementById("name").value;
+            var cardNumber = document.getElementById("card-number").value;
+            var expiryDate = document.getElementById("expiry-date").value;
+            var cvv = document.getElementById("cvv").value;
+
+            // Perform form validation (you can customize this as needed)
+            if (name === "" || cardNumber === "" || expiryDate === "" || cvv === "") {
+                alert("Please fill in all the fields.");
+                return;
+            }
+
+            // Display success message
+            document.getElementById("success-message").style.display = "block";
+        }
+        const selectImage = document.querySelector('.select-image');
+        const inputFile = document.querySelector('#file');
+        const imgArea = document.querySelector('.img-area');
+
+        selectImage.addEventListener('click', function () {
+            inputFile.click();
+        })
+        
+
+        
+
+    </script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eb3333;
+            padding: 20px;
+        }
+
+        .one {
+            display: flex;
+        }
+
+        .container {
+            max-width: 400px;
+            margin: 0 auto;
+            background-color: white;
+            backface-visibility: hidden;
+            border-radius: 5px;
+            filter: opacity(1px);
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .payment {
+            border: solid rgb(150, 146, 194) 3px;
+            margin-left: 20px;
+            margin-right: 20px;
+            padding: 20px;
+            white-space: 20px;
+        }
+
+        h1,
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 10px;
+            color: #555;
+        }
+
+
+        input[type="text"],
+        input[type="number"],
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            margin-bottom: 20px;
+        }
+
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+
+        @media screen and (max-width: 480px) {
+            .container {
+                max-width: 100%;
+            }
+        }
+
+        body {
+            background-color: #fefefe;
+        }
+
+        label {
+            color: rgb(26, 22, 22);
+        }
+
+
+    </style>
+
+
+
+
+</head>
+
+<body>
+
+    <section id="header">
+        <a href="#"><img src="img/logo1-removebg-preview.png" class="logo" alt=""></a>
+
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+               
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="event.html">Events</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a class="active" href="donate.html">Image</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="index 2.html">SignOut</a></li>
+            </ul>
+            <div id="mobile">
+                <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+                <i id="bar" class="fas fa-outdent"></i>
+
+            </div>
+        </div>
+    </section>
+    <section id="page-header" class="image-header">
+
+        <h2> #Upload Image</h2>
+
+
+
+    </section>
+    <section id="about-head" class="section-p1">
+        <img src="img/3204121.jpg" alt="">
+        <div>
+            <h2>Why Upload Image?</h2>
+            <p> Awareness: Images raise awareness about the beauty and conservation needs of wildlife.
+                Connection: Images emotionally connect people to wildlife, fostering empathy and a sense of
+                responsibility.
+                Documentation: Images document wildlife populations, habitats, and behaviors for research and
+                conservation efforts.
+                Advocacy: Images advocate for wildlife conservation, attract support, and raise funds for conservation
+                projects..</p>
+
+
+            <br><br>
+
+            <marquee bgcolor="#ccc" loop="-1" scrollamount="5" width="100%">"Embrace the Wild, Preserve the Harmony."
+            </marquee>
+        </div>
+
+
+    </section>
+
+
+    </div>
+
+    <div class="container">
+        <input type="file" id="file" accept="image/*" hidden>
+        <div class="img-area" data-img="">
+            <i class='bx bxs-cloud-upload icon'></i>
+            <h3>Upload Image</h3>
+            <p>Image size must be less than <span>2MB</span></p>
+        </div>
+        <button class="select-image">Select Image</button>
+    </div>
+
+
+    <section id="newsletter" class="section-p1 section-m1">
+        <div class="newstext">
+            <h4>Sign Up For Newsletters</h4>
+            <p>Get E-mail updates about our latest Rescues and <span>Wildlife news</span></p>
+        </div>
+        <div class="form">
+            <input type="text" placeholder="Your email address">
+            <button class="normal">Sign Up</button>
+
+        </div>
+    </section>
+
+
+    <footer class="section-p1">
+        <div id="cookie-consent">
+            <p>We use cookies to enhance your browsing experience and provide you with personalized content.</p>
+            <button id="accept-btn">Accept</button>
+            <button id="reject-btn">Reject</button>
+            <a href="#" id="learn-more-link">Learn More</a>
+        </div>
+        <div class="col">
+            <img class="logo" src="img/logo1.jpg" alt="">
+            <h4>Contact</h4>
+            <p><strong>Address:</strong>A-124,roorkee, uk</p>
+            <p><strong>Phone:</strong> +0751 898 4567/ (+91) 7294930342</p>
+            <p><strong>Hours:</strong>10:00 - 20:00, Mon-Sat</p>
+            <div class="follow">
+                <h4>Follow Us</h4>
+                <div class='icon'>
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest"></i>
+                    <i class="fab fa-youtube"></i>
+                    <i class="fab fa-linkedin"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About us</a>
+
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <div class="col">
+            <h4>My Account</h4>
+            <a href="#">Sign In</a>
+            <a href="#">View Cart</a>
+            <a href="#">My Wishlist</a>
+            <a href="#">Track My </a>
+            <a href="#">Help</a>
+        </div>
+        <div class="col install">
+            <h4>Install App</h4>
+            <p>From App Store or Google Play</p>
+            <div class="row">
+                <img src="img/pay/app.jpg" alt="">
+                <img src="img/pay/play.jpg" alt="">
+            </div>
+            <p>Secured Payment Gateways</p>
+            <img src="img/pay/pay.png" alt="">
+        </div>
+        <div class="copyright">
+            <p>© 2025, Wildlife Conservation - Made With ❤️ By <strong>dipu thakur</strong></p>
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

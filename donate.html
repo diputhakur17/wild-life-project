@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function submitForm() {
+          // Prevent form submission
+          event.preventDefault();
+    
+          // Get the form inputs
+          var name = document.getElementById("name").value;
+          var cardNumber = document.getElementById("card-number").value;
+          var expiryDate = document.getElementById("expiry-date").value;
+          var cvv = document.getElementById("cvv").value;
+    
+          // Perform form validation (you can customize this as needed)
+          if (name === "" || cardNumber === "" || expiryDate === "" || cvv === "") {
+            alert("Please fill in all the fields.");
+            return;
+          }
+    
+          // Display success message
+          document.getElementById("success-message").style.display = "block";
+        }
+      </script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eb3333;
+      padding: 20px;
+    }
+    .one{
+        display: flex;
+    }
+
+    .container {
+      max-width: 400px;
+      margin: 0 auto;
+      background-color:white;
+      backface-visibility:hidden;
+      border-radius: 5px;
+      filter:opacity(1px);
+      padding: 20px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    .payment{
+        border: solid rgb(150, 146, 194) 3px;
+        margin-left: 20px;
+        margin-right: 20px;
+        padding: 20px;
+        white-space: 20px;
+    }
+
+    h1,h2 {
+      text-align: center;
+      color: #333;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 10px;
+      color: #555;
+    }
+    h2{
+        margin-top: 100px;
+        color: green;
+    }
+
+
+    input[type="text"],
+    input[type="number"],
+    select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+      margin-bottom: 20px;
+    }
+
+    input[type="submit"] {
+      background-color: #4CAF50;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #45a049;
+    }
+
+    @media screen and (max-width: 480px) {
+      .container {
+        max-width: 100%;
+      }
+    }
+    body{
+        background-color: #fefefe;
+    }
+    label{
+        color:rgb(26, 22, 22);
+    }
+  </style>
+
+
+
+
+</head>
+
+<body>
+
+    <section id="header">
+        <a href="#"><img src="img/logo1-removebg-preview.png" class="logo" alt=""></a>
+
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="event.html">Events</a></li>
+                <li><a class="active" href="donate.html">Donate</a></li>
+                <li><a href="image.html">Image</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="index 2.html">SignOut</a></li>
+            </ul>
+            <div id="mobile">
+                <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+                <i id="bar" class="fas fa-outdent"></i>
+
+            </div>
+        </div>
+    </section>
+    <section id="page-header" class="donate-header">
+
+        <h2> #Donate</h2>
+
+   
+
+    </section>
+    <section id="about-head" class="section-p1">
+        <img src="img/Screenshot 2023-06-06 at 2.42.03 AM.png" alt="">
+        <div>
+            <h2>Why Donate?</h2>
+            <p> Donating to wildlife supports conservation efforts, preserves biodiversity, aids in wildlife rehabilitation, promotes education and awareness, and encourages sustainable development practices for the benefit of both wildlife and humans.</p>
+
+                
+            <br><br>
+
+            <marquee bgcolor="#ccc" loop ="-1" scrollamount="5" width="100%">"Embrace the Wild, Preserve the Harmony."</marquee>
+        </div>
+
+    </section>
+    <h1> Donation Section</h1> <br>
+    <br>
+    <div class="container">
+
+        <h1>Payment Gateway</h1>
+        <form>
+          <label for="name">Cardholder Name</label>
+          <input type="text" id="name" name="name" required autocomplete="off">
+    
+          <label for="card-number">Card Number</label>
+          <input type="number" id="card-number" name="card-number" required autocomplete="off">
+    
+          <label for="expiry-date">Expiry Date</label>
+          <input type="text" id="expiry-date" name="expiry-date" required autocomplete="off">
+    
+          <label for="cvv">CVV</label>
+          <input type="number" id="cvv" name="cvv" required autocomplete="off">
+
+          <label for="expiry-date">Amount</label>
+          <input type="text" id="expiry-date" name="expiry-date" required autocomplete="off">
+    
+        </form>
+
+        
+        <h3>
+            Other Online Mode of Payment  
+        </h3>
+        <div class="payment">
+           <a href="https://paytm.com/"><img src="img/WhatsApp Image 2023-06-05 at 20.14.18.jpeg" width="60" alt=""></a> 
+           <a href="https://www.phonepe.com/"><img src="img/phonepay1.png" width="60" alt=""></a>
+           <a href="https://pay.google.com/gp/w/u/0/home/signup?sctid=923892857000165"><img src="img/gpay2.jpg" width="60" alt=""></a>
+           <a href="https://pay.amazon.com/"><img src="img/amazonpay1.png" width = "60"alt=""></a>
+        </div>
+    
+       
+    </div>
+        
+    <div class="container">
+        <form onsubmit="submitForm()">
+          <!-- Form inputs omitted for brevity -->
+          <input type="submit" value="Submit">
+        </form>
+        <div id="success-message" style="display: none;">
+          <h2>Payment Successful!</h2>
+          <p>Thank you for your payment.</p>
+        </div>
+        <!-- Other online payment methods omitted for brevity -->
+      </div>
+     
+    
+    
+    <section id="newsletter" class="section-p1 section-m1">
+        <div class="newstext">
+            <h4>Sign Up For Newsletters</h4>
+            <p>Get E-mail updates about our latest Rescues and <span> Wildlife news</span></p>
+        </div>
+        <div class="form">
+            <input type="text" placeholder="Your email address">
+            <button class="normal">Sign Up</button>
+          
+        </div>
+    </section>
+
+
+    <footer class="section-p1">
+        <div id="cookie-consent">
+            <p>We use cookies to enhance your browsing experience and provide you with personalized content.</p>
+            <button id="accept-btn">Accept</button>
+            <button id="reject-btn">Reject</button>
+            <a href="#" id="learn-more-link">Learn More</a>
+          </div>
+        <div class="col">
+            <img class="logo" src="img/logo1.jpg" alt="" >
+            <h4>Contact</h4>
+            <p><strong>Address:</strong>A-124,roorkee, uk</p>
+            <p><strong>Phone:</strong> +0751 898 4567/ (+91) 7294930342</p>
+            <p><strong>Hours:</strong>10:00 - 20:00, Mon-Sat</p>
+            <div class="follow">
+                <h4>Follow Us</h4>
+                <div class ='icon'>
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest"></i>
+                    <i class="fab fa-youtube"></i>
+                    <i class="fab fa-linkedin"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About us</a>
+            
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <div class="col">
+            <h4>My Account</h4>
+            <a href="#">Sign In</a>
+            <a href="#">View Cart</a>
+            <a href="#">My Wishlist</a>
+            <a href="#">Track My </a>
+            <a href="#">Help</a>
+        </div>
+        <div class="col install">
+            <h4>Install App</h4>
+            <p>From App Store or Google Play</p>
+            <div class="row">
+                <img src="img/pay/app.jpg" alt="">
+                <img src="img/pay/play.jpg" alt="">
+            </div>
+            <p>Secured Payment Gateways</p>
+            <img src="img/pay/pay.png" alt="">
+        </div>
+        <div class="copyright">
+            <p>© 2025,Wildlife Conservation - Made With ❤️ By <strong>dipu thakur</strong></p>
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"
+        integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        table {
+            margin-top: 50px;
+            text-align: center;
+            background: #088178;
+            color: #e8e8e8;
+        }
+
+        #show th,
+        #show td {
+            padding: 13px;
+        }
+
+        #btna td input {
+            width: 100%;
+            color: green;
+            font-weight: bolder;
+            font-size: 14px;
+
+        }
+
+        #btna {
+            color: rgb(144, 220, 38);
+            font-size: 14px;
+            
+
+        }
+        #btn{
+            color: rgb(255, 255, 255);
+            background-color: #088178;
+            font-size: larger;
+            font-weight: bolder;
+   
+        }
+    </style>
+
+
+
+</head>
+
+<body>
+
+    <section id="header">
+        <a href="#"><img src="img/logo1-removebg-preview.png" class="logo" alt=""></a>
+
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a class="active" href="event.html">Events</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="image.html">Image</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="index 2.html">SignOut</a></li>
+            </ul>
+            <div id="mobile">
+                <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+                <i id="bar" class="fas fa-outdent"></i>
+
+            </div>
+        </div>
+    </section>
+    <section id="page-header" class="event-header">
+
+        <h2> #Events</h2>
+
+
+
+    </section>
+    <section id="about-head" class="section-p1">
+        <img src="img/4954013.jpg"">
+        <div>
+            <h2>Purpose Of Events</h2>
+            <p>Events in wildlife conservation serve the following purposes:
+
+                Raise awareness and educate the public.
+                Generate funds for conservation efforts.
+                Engage the community in conservation activities.
+                Recruit volunteers to support conservation projects.
+                Advocate for policy changes and influence decision-making.
+                Celebrate conservation achievements and inspire others.
+                Overall, events play a crucial role in promoting wildlife conservation, mobilizing support, and making a positive impact on endangered species and their habitats.</p>
+
+                
+            <br><br>
+
+            <marquee bgcolor=" #ccc" loop="-1" scrollamount="5" width="100%">"Embrace the Wild, Preserve the Harmony."
+        </marquee>
+        </div>
+    </section>
+    <center>
+        <h2>Register The Event</h2>
+
+        <section id="form-details">
+
+            <div class="overlay">
+                <div class="container">
+                    <h3>Calling all enthusiasts! </h3>
+                    <p> Bringing together passionate individuals to celebrate and create positive change. !</p>
+                    <form  autocomplete="off">
+                        <input type="text" name="fname" id="fname" placeholder="Event Name">
+                        <input type="date" name="date" id="date" placeholder="Date">
+                        <input type="text" name="location" id="location" placeholder="Location">
+                        <input type="text" name="speaker" id="speaker" placeholder="Speaker">
+                        <input type="text" name="description" id="description" placeholder="Description">
+                        <input type="text" name="registration" id="registration" placeholder="Registration Link">
+                        <input type="text" name="organizer" id="organizer" placeholder="organizer"></action>
+                        <tr id="btna">
+                            <td colspan="2"><input type="button" name="button" id="btn" value="HOST" onclick="AddRow()"></td>
+                        </tr>
+        
+                    </form>
+                </div>
+            </div>
+
+        </section>
+
+
+        <table border="4" id="show">
+            <thead>
+                <tr>
+                    <th>Event Name</th>
+                    <th>Date</th>
+                    <th>Location</th>
+                    <th>Speaker</th>
+                    <th>Description</th>
+                    <th>Registration Link</th>
+                    <th>Organizer</th>
+                    
+
+                </tr>
+            </thead>
+        </table>
+    </center>
+
+    <script>
+
+        var list1 = [];
+        var list2 = [];
+        var list3 = [];
+        var list4 = [];
+        var list5 = [];
+        var list6 = [];
+        var list7 = [];
+       
+
+        var n = 1;
+        var x = 0;
+
+        function AddRow() {
+
+            var AddRown = document.getElementById('show');
+            var NewRow = AddRown.insertRow(n);
+
+            list1[x] = document.getElementById("fname").value;
+            list2[x] = document.getElementById("date").value;
+            list3[x] = document.getElementById("location").value;
+            list4[x] = document.getElementById("speaker").value;
+            list5[x] = document.getElementById("description").value;
+            list6[x] = document.getElementById("registration").value;
+            list7[x] = document.getElementById("organizer").value;
+            
+
+            var cel1 = NewRow.insertCell(0);
+            var cel2 = NewRow.insertCell(1);
+            var cel3 = NewRow.insertCell(2);
+            var cel4 = NewRow.insertCell(3);
+            var cel5 = NewRow.insertCell(4);
+            var cel6 = NewRow.insertCell(5);
+            var cel7 = NewRow.insertCell(6);
+            
+
+            cel1.innerHTML = list1[x];
+            cel2.innerHTML = list2[x];
+            cel3.innerHTML = list3[x];
+            cel4.innerHTML = list4[x];
+            cel5.innerHTML = list5[x];
+            cel6.innerHTML = list6[x];
+            cel7.innerHTML = list7[x];
+          
+
+            n++;
+            x++;
+        }
+
+
+    </script>
+
+    <section id="feature" class="section-p1">
+        <div class="fe-box">
+            <img src="img/features/f1.png" alt="">
+            <h6>Easily Accesible</h6>
+        </div>
+        <div class="fe-box">
+            <img src="img/features/f2.png" alt="">
+            <h6>Quick Response</h6>
+        </div>
+        <div class="fe-box">
+            <img src="img/features/f3.png" alt="">
+            <h6>Rewards</h6>
+        </div>
+        <div class="fe-box">
+            <img src="img/features/f4.png" alt="">
+            <h6>Promotions</h6>
+        </div>
+        <div class="fe-box">
+            <img src="img/features/f5.png" alt="">
+            <h6>Happy Sell</h6>
+        </div>
+        <div class="fe-box">
+            <img src="img/features/f6.png" alt="">
+            <h6>24/7 Support</h6>
+        </div>
+    </section>
+    <section id="newsletter" class="section-p1 section-m1">
+        <div class="newstext">
+            <h4>Sign Up For Newsletters</h4>
+            <p>Get E-mail updates about our latest Rescues and <span> Wildlife news</span></p>
+        </div>
+        <div class="form">
+            <input type="text" placeholder="Your email address">
+            <button class="normal">Sign Up</button>
+
+        </div>
+    </section>
+
+    <footer class="section-p1">
+        <div id="cookie-consent">
+            <p>We use cookies to enhance your browsing experience and provide you with personalized content.</p>
+            <button id="accept-btn">Accept</button>
+            <button id="reject-btn">Reject</button>
+            <a href="#" id="learn-more-link">Learn More</a>
+        </div>
+        <div class="col">
+            <img class="logo" src="img/logo1.jpg" alt="">
+            <h4>Contact</h4>
+            <p><strong>Address:</strong>A-124,roorkee, uk</p>
+            <p><strong>Phone:</strong> +0751 898 4567/ (+91) 7294930342</p>
+            <p><strong>Hours:</strong>10:00 - 20:00, Mon-Sat</p>
+            <div class="follow">
+                <h4>Follow Us</h4>
+                <div class='icon'>
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest"></i>
+                    <i class="fab fa-youtube"></i>
+                    <i class="fab fa-linkedin"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About us</a>
+
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <div class="col">
+            <h4>My Account</h4>
+            <a href="#">Sign In</a>
+            <a href="#">View Cart</a>
+            <a href="#">My Wishlist</a>
+            <a href="#">Track My </a>
+            <a href="#">Help</a>
+        </div>
+        <div class="col install">
+            <h4>Install App</h4>
+            <p>From App Store or Google Play</p>
+            <div class="row">
+                <img src="img/pay/app.jpg" alt="">
+                <img src="img/pay/play.jpg" alt="">
+            </div>
+            <p>Secured Payment Gateways</p>
+            <img src="img/pay/pay.png" alt="">
+        </div>
+        <div class="copyright">
+            <p>© 2025,Wildlife Conservation - Made With ❤️ By <strong>dipu thakur</strong></p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

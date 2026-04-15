@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>thakur's Login Form</title>
+	<link rel="stylesheet" type="text/css" href="style 2.css">
+	<!-- <link rel="stylesheet" type="text/css" href="styles.css"> -->
+	<link href="https://fonts.googleapis.com/css?family=Poppins:600&display=swap" rel="stylesheet">
+	<script src="https://kit.fontawesome.com/a81368914c.js"></script>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<style>
+		
+	</style>
+</head>
+<body>
+
+	<img class="wave" src="img/wave.png">
+	
+	
+	<div class="container">
+		<div class="img">
+			<img src="img/undraw_relaxing_walk_re_7fko.svg">
+		</div>
+		<div class="logo">
+			<img src="img/logo1-removebg-preview.png" alt="">
+		</div>
+
+		<div class="text">
+			<p>Made With ❤️ By <span>dipu thakur</span> </p>
+		</div>
+		<div class="login-content">
+			<form action="index 2.html" autocomplete="off">
+				<img src="img/avatar.svg">
+				<h2 class="title">Welcome</h2>
+           		<div class="input-div one">
+           		   <div class="i">
+           		   		<i class="fas fa-user"></i>
+           		   </div>
+           		   <div class="div">
+           		   		
+           		   		<input type="text" placeholder="Username" class="input" id="email" required/>
+					
+           		   </div>
+           		</div>
+           		<div class="input-div pass">
+           		   <div class="i"> 
+           		    	<i class="fas fa-lock"></i>
+           		   </div>
+           		   <div class="div">
+           		    	
+           		    	<input type="password" placeholder="Password" class="input" id="password"  required/>
+            	   </div>
+            	</div>
+            	<a href="#">Forgot Password?</a>
+            	<input type="submit" class="btn" value="Login" onclick= "auth()" /> 
+				<input type="submit" class="btn" value="SignUp" onclick= "signup()" /> 
+            </form>
+        </div>
+    </div>
+    <script>
+		function auth(){
+			
+			var password = document.getElementById("password");
+			var length = document.getElementById('length');
+
+			if(password.value.length >= 8){
+				window.location.assign("index.html");
+				alert("Login Successfully");
+					
+			}
+			else{
+				alert("Invalid Information ");
+				
+			}
+		}
+		function signup(){
+			window.location.assign("index copy.html");
+		}
+	</script>
+</body>
+</html>
